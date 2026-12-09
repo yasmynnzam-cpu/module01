@@ -1,0 +1,24 @@
+MINUTES — AUBE Range Marketing Launch
+- Date: Today (December 9, 2026)
+- Participants: You (Project Manager), Marek Nowak (Sales Director), Léo (Marketing), Sofia Reyes (Designer)
+
+DECISIONS
+- Retail price for the AUBE bedside lamp set at €79 (changed from the initial €89 proposal to align with Bazar Betelgeuse's entry-level positioning while preserving margins).
+- Photo shoot moved from 11 days to 14 days from today due to photographer availability, still fitting within Léo's 3-week window for launch visuals.
+- Proposed advertising budget adjusted from €15,000 to €12,000 to improve chances of finance approval (covering Sub-Ether network ads and Hitchhiker's Guide to the Galaxy inserts).
+- Influencer strategy deferred until the ad budget is approved by finance.
+
+ACTIONS
+| What | Who | By when |
+|------|-----|---------|
+| Confirm the photo shoot slot for 14 days from today with the photographer | You | Soon / ahead of the shoot |
+| Write and send the photo shoot brief | Sofia Reyes | Within 1 week (7 days) |
+| Redo and send the ad budget breakdown for €12,000 | Léo | In 4 days |
+| Present the €12,000 ad budget to the finance department for approval | Marek Nowak | In 8 days |
+| Send the interior design influencer list with a cost estimate | Léo | In 8 days |
+| Send out the meeting minutes | You | Tonight |
+
+OPEN ISSUES
+- Whether to pay influencers or send them lamps (to be decided after finance approves the ad budget).
+- Final finance department sign-off on the €12,000 advertising budget.
+
